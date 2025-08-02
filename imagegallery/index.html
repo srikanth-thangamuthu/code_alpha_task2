@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Image Gallery</title>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Tag Filter -->
+    <nav>
+      <div class="items">
+        <span class="item active" data-name="all">All</span>
+        <span class="item" data-name="batman">Batman</span>
+        <span class="item" data-name="hulk">Hulk</span>
+        <span class="item" data-name="thor">Thor</span>
+        <span class="item" data-name="superman">Superman</span>
+        <span class="item" data-name="ironman">Ironman</span>
+      </div>
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="search-wrapper">
+      <input type="text" id="search-box" placeholder="Search superheroes...">
+    </div>
+
+    <!-- Image Gallery -->
+    <div class="gallery">
+      <!-- Add your images here with class="images show" and data-name -->
+      <div class="images show" data-name="batman"><span><img src="imagegall/bm1.webp" alt=""></span></div>
+      <div class="images show" data-name="batman"><span><img src="imagegall/bm2.webp" alt=""></span></div>
+      <div class="images show" data-name="batman"><span><img src="imagegall/bm3.jpeg" alt=""></span></div>
+      <div class="images show" data-name="batman"><span><img src="imagegall/bm4.webp" alt=""></span></div>
+      <div class="images show" data-name="hulk"><span><img src="imagegall/hulk1.webp" alt=""></span></div>
+      <div class="images show" data-name="hulk"><span><img src="imagegall/hulk2.webp" alt=""></span></div>
+      <div class="images show" data-name="hulk"><span><img src="imagegall/hulk3.jpeg" alt=""></span></div>
+      <div class="images show" data-name="hulk"><span><img src="imagegall/hulk4.webp" alt=""></span></div>
+      <div class="images show" data-name="thor"><span><img src="imagegall/th1.webp" alt=""></span></div>
+      <div class="images show" data-name="thor"><span><img src="imagegall/th2.jpeg" alt=""></span></div>
+      <div class="images show" data-name="thor"><span><img src="imagegall/th3.webp" alt=""></span></div>
+      <div class="images show" data-name="thor"><span><img src="imagegall/th4.webp" alt=""></span></div>
+      <div class="images show" data-name="superman"><span><img src="imagegall/sm1.webp" alt=""></span></div>
+      <div class="images show" data-name="superman"><span><img src="imagegall/sm2.jpeg" alt=""></span></div>
+      <div class="images show" data-name="superman"><span><img src="imagegall/sm3.webp" alt=""></span></div>
+      <div class="images show" data-name="superman"><span><img src="imagegall/sm4.jpeg" alt=""></span></div>
+      <div class="images show" data-name="ironman"><span><img src="imagegall/ironman1.webp" alt=""></span></div>
+      <div class="images show" data-name="ironman"><span><img src="imagegall/ironman2.webp" alt=""></span></div>
+      <div class="images show" data-name="ironman"><span><img src="imagegall/ironman3.webp" alt=""></span></div>
+      <div class="images show" data-name="ironman"><span><img src="imagegall/ironman4.webp" alt=""></span></div>
+    </div>
+
+    <!-- No result message -->
+    <p id="no-result" class="no-result">No images found.</p>
+  </div>
+
+  <!-- Lightbox Viewer -->
+  <div class="lightbox" id="lightbox">
+    <span class="close-btn" id="close-btn">&times;</span>
+    <img src="" alt="Full Image" id="lightbox-img">
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
